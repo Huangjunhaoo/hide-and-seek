@@ -1,3 +1,16 @@
+# hide-and-seek — 0.1.84
+
+当前分享版：**0.1.84**（2026-12-02）。[下载 Mac 分享包](https://github.com/Huangjunhaoo/hide-and-seek/releases/download/v0.1.84/Hide-and-Seek-0.1.84-Mac.zip) · [发布页与 SHA-256 校验](https://github.com/Huangjunhaoo/hide-and-seek/releases/tag/v0.1.84)
+
+包含 0.1.83 的重新初始化内存、自动化死锁、长 SysEx 实时分配和计数溢出修复；本版另修复 AU 离散参数标签的 CoreFoundation 小额泄漏。
+
+先退出音频宿主，再运行 ZIP 内的 `Install.command`。安装器备份旧程序，只替换软件，不复制或覆盖现有用户预设、槽位或设置。包内工厂预设仅供手动参考。
+
+本次完整项目源码、构建说明和第三方授权在分享 ZIP 的 **Source** 目录；GitHub 标签自动生成的 Source code 压缩包不是本次修复源码。AU 已在本机安装并通过 auval、签名及二进制核验；51 个已有预设/设置文件核对无变化。未完成所有 DAW、多小时真实演奏验收。
+
+<details>
+<summary>历史项目说明（其中的版本及下载链接可能已过期）</summary>
+
 # Hide and Seek
 
 **双引擎立体声效果器 · Chicken Chukka**
@@ -78,3 +91,6 @@
 ## 定档范围
 
 以上数字来自各音色的开发对照轮次。原机主控版本当时未读出，模拟输入输出级也没有完整建模。长混响的自由相位、演奏电平和调制历史都会影响单次录音，因此这里按具体设置报告结果。0.1.81 已通过 macOS AU 验证。独立版和 AU 均检查了按所选槽保存与加载、右键改名与删除，以及中文名称与菜单省略号的显示。
+
+
+</details>
