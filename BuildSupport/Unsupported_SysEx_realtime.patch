@@ -1,0 +1,86 @@
+--- a/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm
++++ b/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm
+@@ -1570,6 +1570,10 @@
+     {
+         if constexpr (pluginWantsMidiInput)
+         {
++           #if HSV2_DROP_UNSUPPORTED_SYSEX
++            // This plugin has no SysEx controls. Avoid buffering unsupported data on the audio thread.
++            return noErr;
++           #endif
+             const ScopedLock sl (incomingMidiLock);
+             incomingEvents.addEvent (inData, (int) inLength, 0);
+             return noErr;
+@@ -1587,13 +1591,28 @@
+ 
+         for (uint32_t i = 0; i < list->numPackets; ++i)
+         {
+-            toBytestreamDispatcher.dispatch (reinterpret_cast<const uint32_t*> (packet->words),
+-                                             reinterpret_cast<const uint32_t*> (packet->words + packet->wordCount),
+-                                             static_cast<double> (packet->timeStamp + inOffsetSampleFrame),
+-                                             [this] (const ump::BytestreamMidiView& message)
+-                                             {
+-                                                 incomingEvents.addEvent (message.getMessage(), (int) message.timestamp);
+-                                             });
++            const auto addMessage = [this] (const ump::BytestreamMidiView& message)
++            {
++                incomingEvents.addEvent (message.getMessage(), (int) message.timestamp);
++            };
++            const auto timestamp = static_cast<double> (packet->timeStamp + inOffsetSampleFrame);
++            const auto* begin = reinterpret_cast<const uint32_t*> (packet->words);
++            const auto* end = begin + packet->wordCount;
++           #if HSV2_DROP_UNSUPPORTED_SYSEX
++            // Skip SysEx7/SysEx8 before the dispatcher assembles an owned message.
++            for (auto* word = begin; word < end;)
++            {
++                const auto words = ump::Utils::getNumWordsForMessageType (*word);
++                if (words == 0 || static_cast<size_t> (end - word) < words)
++                    break;
++                const auto type = ump::Utils::getMessageType (*word);
++                if (type != 0x3 && type != 0x5)
++                    toBytestreamDispatcher.dispatch (word, word + words, timestamp, addMessage);
++                word += words;
++            }
++           #else
++            toBytestreamDispatcher.dispatch (begin, end, timestamp, addMessage);
++           #endif
+ 
+             packet = MIDIEventPacketNext (packet);
+         }
+--- a/modules/juce_audio_processors/format_types/juce_VST3Common.h
++++ b/modules/juce_audio_processors/format_types/juce_VST3Common.h
+@@ -1370,7 +1370,7 @@
+     }
+ 
+     //==============================================================================
+-    static void toMidiBuffer (MidiBuffer& result, Steinberg::Vst::IEventList& eventList)
++    static void toMidiBuffer (MidiBuffer& result, Steinberg::Vst::IEventList& eventList, bool ignoreSysEx = false)
+     {
+         const auto numEvents = eventList.getEventCount();
+ 
+@@ -1379,6 +1379,10 @@
+             Steinberg::Vst::Event e;
+ 
+             if (eventList.getEvent (i, e) != Steinberg::kResultOk)
++                continue;
++
++            if (ignoreSysEx && e.type == Steinberg::Vst::Event::kDataEvent
++                            && e.data.type == Steinberg::Vst::DataEvent::kMidiSysEx)
+                 continue;
+ 
+             if (const auto message = toMidiMessage (e))
+--- a/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.cpp
++++ b/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.cpp
+@@ -3751,7 +3751,11 @@
+ 
+        #if JucePlugin_WantsMidiInput
+         if (isMidiInputBusEnabled && data.inputEvents != nullptr)
+-            MidiEventList::toMidiBuffer (midiBuffer, *data.inputEvents);
++            MidiEventList::toMidiBuffer (midiBuffer, *data.inputEvents
++                                      #if HSV2_DROP_UNSUPPORTED_SYSEX
++                                       , true
++                                      #endif
++                                       );
+        #endif
+ 
+         if (detail::PluginUtilities::getHostType().isWavelab())

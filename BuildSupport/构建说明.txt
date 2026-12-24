@@ -1,0 +1,12 @@
+依赖：CMake 3.22 或更新版本，JUCE 8.0.6，Xcode Command Line Tools，Apple Silicon。
+使用独立复制的 JUCE 8.0.6，不要使用共享目录链接。先执行：
+python3 BuildSupport/apply_patches.py /absolute/path/to/private/JUCE-8.0.6
+
+构建：
+cmake -S Source -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_ARCHITECTURES=arm64 -DCMAKE_OSX_DEPLOYMENT_TARGET=15.6 -DJUCE_DIR=/absolute/path/to/private/JUCE-8.0.6 -DLF_BUILD_MIDI_APP=ON -DLF_SANITIZE=OFF
+cmake --build build --target HSV2Standalone HSV2Plugin_AU --parallel 2
+
+DSP 预编译核心与定档版相同。SysEx 过滤宏只对本产品 AU／VST3 目标开启，其他工程默认保持原始行为。
+JUCE 本体未重复附入此交付包，三个补丁可复现本次框架修改。
+
+完成独立版构建后请执行 codesign --force --deep --sign - --timestamp=none "build/HSV2Standalone_artefacts/Release/Hide&Seek V2.app"，再执行 codesign --verify --deep --strict 检查。

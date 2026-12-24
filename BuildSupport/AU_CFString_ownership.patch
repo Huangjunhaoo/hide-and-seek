@@ -1,0 +1,20 @@
+--- a/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm
++++ b/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm
+@@ -1128,7 +1128,7 @@
+                         *outStrings = CFArrayCreate (nullptr,
+                                                      (const void **) valueStrings->getRawDataPointer(),
+                                                      valueStrings->size(),
+-                                                     nullptr);
++                                                     &kCFTypeArrayCallBacks);
+ 
+                         return noErr;
+                     }
+@@ -2357,7 +2357,7 @@
+                 for (int i = 0; i < numSteps; ++i)
+                 {
+                     auto value = (float) i / maxValue;
+-                    stringValues->add (CFStringCreateCopy (nullptr, (getTextValue (value).toCFString())));
++                    stringValues->add (getTextValue (value).toCFString());
+                 }
+             }
+ 

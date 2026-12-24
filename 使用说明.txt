@@ -1,0 +1,39 @@
+Hide&Seek V2 2.0.3 — Ramp
+2026-12-08 · Chicken Chukka · Apple Silicon
+
+使用
+点击主界面右上角 RAMP 下拉入口，打开二级菜单。
+选择 L TIME、L MODIFY、BLEND、R MODIFY、R TIME，可同时选择多个目标。
+ENABLE 打开后，所选参数开始自动移动。
+打开 BOUNCE 可连续往返；关闭后只扫动一次并停在终点。
+SWEEP 选择范围：Bottom = 最小值与旋钮设定位置之间；Top = 旋钮设定位置与最大值之间。
+POLARITY 选择首程方向：Rise 上升，Fall 下降。
+SPEED 越大越快；RESTART 从头开始。面板关闭后仍会继续运行。
+主界面旋钮和读数显示实际扫动位置。拖动旋钮可调整范围端点，输入数值时显示不会抢占编辑。
+MIX、SYNC、TRAILS 及原有旋钮布局保持原有用途。
+
+预设
+Ramp 的目标、开关、范围、方向、速度随 PC 000–127 音色和工程状态保存。
+保存的是你设定的端点，不会保存正在移动的瞬间位置；自动移动不会把音色标记为已编辑。
+旧版 V2 预设可直接读取。包含 Ramp 设置的预设应在本版本使用。
+未给初始槽位添加音色，也没有覆盖已有用户音色或会话设置。
+
+MIDI · CH3
+CC20 = Ramp Speed（0–127）
+CC61–65 = 五个目标开关（依次同上述排列）
+CC66 = Bounce；CC67 = Bottom/Top；CC68 = Fall/Rise。
+CC52 沿用 Onward 的停止/启用方式：0 停止，非零启用。
+原有 PC、CC19、CC26、同步及 Trails 控制保持可用。
+
+声音与验证
+本次公开版已移除独立版的参考音频。接入音频接口后，使用 Live stereo 或 Live MISO。
+在 48 kHz 下对照已定档的 2.0.3 AU，12 个模式分别测试静态及 Ramp，24 组输出和参数状态一致。
+本次为离线验证，实际演奏时的延迟取决于接口和缓冲大小。
+
+安装
+将 Hide&Seek V2.app 放入 /Applications。
+将 AU/Hide&Seek V2.component 放入 ~/Library/Audio/Plug-Ins/Components。
+重启音频宿主后载入更新。此包仅提供 App 和 AU。
+源码和既有 JUCE 构建补丁随包附上，构建说明见 BuildSupport。
+
+本次 Bug 修复详情见 Hide&Seek V2 Bug检查报告.txt。

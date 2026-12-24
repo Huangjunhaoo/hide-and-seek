@@ -1,0 +1,637 @@
+{
+  "date": "2026-12-04",
+  "passed": true,
+  "prepared_only": true,
+  "files": [
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_glue_stream.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_glue_stream.cpp",
+      "sha256": "d6c3797d08c4751de23c560b43178a8dd938a0c826aabb91ed30b3f189effb3c"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_spectral.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_spectral.cpp",
+      "sha256": "e512260fd9a4f9a6b05173c0416d5dbffd1045228545897b2d814231510060b6"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/pure_engine_startup.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/pure_engine_startup.cpp",
+      "sha256": "0d976146b78c8cdbf255ac36ccfce3106e4aa3748c57b45b4fd3094fc958f0bb"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_swell.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_swell.cpp",
+      "sha256": "be9edb9e4977b802c21f1160a45ff91d6c8d94173aa0934eb219051fce50f818"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/positive_power_numeric.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/positive_power_numeric.cpp",
+      "sha256": "8020a0916a4660a58d24ec955e41e8ad366174fd220bd0d3c3c1011fa80999a9"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_pitch.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_pitch.cpp",
+      "sha256": "5debbfeaf14a5526ae1fff03ccf53b5fa5a419f2af7637763c3c2ffc3a2b399d"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/mode_transition.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/mode_transition.cpp",
+      "sha256": "1bb81d371d0052f33643f306134e4a052e99b38c69f100e1e927dc5afaca19da"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_shared_analysis.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_shared_analysis.hpp",
+      "sha256": "0325294fcb7e5118b4017131924feb653ba2a99a19031c3bef29e62f5794e9cc"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_audio_frame_orchestrator.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_audio_frame_orchestrator.hpp",
+      "sha256": "6b08f54eb42472a061860ca134ce743f4561eb34ccc63037c00fefd85b36b249"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_shared_chain.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_shared_chain.hpp",
+      "sha256": "303463a342c8ede4992ab24e666e0d3314ec37790bc85cced590c8bdb6947b61"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_ensemble.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_ensemble.hpp",
+      "sha256": "daaab7fa19861a0beb89b5316a25c8e422edeeca21920192a089ce6b048fd64e"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/gen_adapter.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/gen_adapter.hpp",
+      "sha256": "a1f95648dc430f37fcde10cba326fe68f0ed1f6e357581fabfc87ef5049a98f1"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_glue_output.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_glue_output.hpp",
+      "sha256": "13ea799fa14c1501440c1fe71acf670a9f8ace74caa5dd266bc1388046bf1ed8"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_gen.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_gen.cpp",
+      "sha256": "eb411d380d5343ff72d9fd4dace8dcdd35f37f344cc95d52dac037972030529d"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_glue_processor.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_glue_processor.cpp",
+      "sha256": "e58dfffb56fc8856c793a6560b9c8872ab5a93b2faf5bdd652873df87f719f77"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_common_math.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_common_math.hpp",
+      "sha256": "2826ae124c16366dce5f0fe1e5e285ffd250c0d7e16cfbcd1a629ec77c370ce1"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/initializer_dispatch.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/initializer_dispatch.hpp",
+      "sha256": "36948b62b51740bf01e7375cd3a8eb4e6a6b4c01ad0dae65c3961b5f3ffc954b"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/numeric_constants.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/numeric_constants.hpp",
+      "sha256": "a920eb7da40e7c94260e2f60bb2b67892c2f5ea96a3f8ea52d696576ecf68fcb"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/pure_engine_components.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/pure_engine_components.hpp",
+      "sha256": "573cf5e3357b413781d70704ac3b8abb0dca317fe0b2aa43616fe0ce0205cbc1"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/kernel_rack.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/kernel_rack.hpp",
+      "sha256": "2622561dc956a0c54a351e6a4c7f44b11375918248641432e2b4b38e4ea34e31"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_control_audio_bridge.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_control_audio_bridge.cpp",
+      "sha256": "064c34318045645fa056b7c5d4167183228948b86901efa8f19d0d62f0c7303f"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_phaser.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_phaser.hpp",
+      "sha256": "8b73f0a1c163667e53026b43e6bc531bebbe892c1a5ffb5cddf300dffdcaea59"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/receiver_mailbox_bridge.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/receiver_mailbox_bridge.hpp",
+      "sha256": "b33b75aea62f93f03f74c34417576e49737c317f69e859d3c5dcdffa58e31322"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/kernel_rack_bindings.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/kernel_rack_bindings.cpp",
+      "sha256": "686932fd64bc96e37c7ac329d7015ab5872ce2af58e2b7a569bb7aeb95a6b55b"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/foreground_protocol.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/foreground_protocol.cpp",
+      "sha256": "0e975777b0d9952ca4bae8212a15b664f12b1c904ea837be19d43fb9e4a0ec32"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/finite_tanh_coefficients.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/finite_tanh_coefficients.hpp",
+      "sha256": "42a7d84ad799c9df5aa17ff33a50667400f3cfb15b26550b532991f81efc85ff"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/complete_backend.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/complete_backend.cpp",
+      "sha256": "1511c3ab2a6556b6936e1cf9ef5f0164e9f1e92637304ef6b4b5663d94cf32e5"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/cosine_constants.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/cosine_constants.hpp",
+      "sha256": "27c782b05bc8fed4d81f24b66df7a5825fe1130ba45e638f90a848382facd5e3"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_control_receiver.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_control_receiver.cpp",
+      "sha256": "553be2ac386a911ed040c0093cfc67b648f81a7e48d4cf0aba9956e99e05d3d8"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/gen_block.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/gen_block.cpp",
+      "sha256": "5d092ab765b913b88701fdd14f7898e00a0668258ea15aa5b23107b9d97ffa62"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_fft128.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_fft128.hpp",
+      "sha256": "f01e4742e7af0e4cde24c876887c6b90eb1f9a262802135e48c3e1ebfaf21eac"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/pure_engine.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/pure_engine.hpp",
+      "sha256": "c988ad123946a757a66a6f30614c243bacc79d4f366f7fadfa9368c19865f34a"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_audio_control.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_audio_control.hpp",
+      "sha256": "032b0f43986e0b72401784d0776dd67fd34112817347e1b45e144bd70d327ea6"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_glue_saturation.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_glue_saturation.hpp",
+      "sha256": "5d66dffe003e7b6a82837dec45b1a95ae09c16a5b1d2eca089a76f406613d078"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_grain.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_grain.cpp",
+      "sha256": "29a60abcc52d4f1578efbf989cc7247a6daa10d1fcb059c7a2716d478512fffc"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_eq.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_eq.cpp",
+      "sha256": "9821e2091228095f56afcfc06326f9d040f034a0ec44fd3b01fc46ec19f7925a"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/startup_numerics.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/startup_numerics.hpp",
+      "sha256": "635e219fadcf255f3ee47ba8ddfbe8af1da4cfda39564f943aa90106467dc32b"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/positive_power_log2_coefficients.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/positive_power_log2_coefficients.hpp",
+      "sha256": "6e5e03a3ebcccd9e8092fde190aa84676206776b92696c2d38e0ca35b48deefd"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_fft512.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_fft512.hpp",
+      "sha256": "174e29884be8ec4f99a16e1d2545a9b27843b6d796b2bf7edb0197f1cb440119"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_control_lifecycle.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_control_lifecycle.hpp",
+      "sha256": "889a626c7bdcd0346464fb7e39bf3ceb8ee012b7fbccd3e973e16b9e35c11e3b"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_impulse.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_impulse.hpp",
+      "sha256": "0b812e220d248ef4d1e272a2dd4a0cf78a8257723a4607858d9e58371e0a5f34"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/positive_power_status.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/positive_power_status.hpp",
+      "sha256": "39aa2a6fd1dd13a0467c99d173fcbc34e3dba156896ce6fbb64d9e2d81d7c9e6"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/pure_engine_foreground.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/pure_engine_foreground.hpp",
+      "sha256": "6454d73665c2093c19f5ab9d86de23d920968849fcebf081ad315777e180b878"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_reverb.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_reverb.cpp",
+      "sha256": "85d65f484df15038aa76d70d06d423fb90252fdf56ab8ac356ad0c1548521cb9"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_resonator.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_resonator.cpp",
+      "sha256": "f707001dc846e165fa91034b0937ec77b623ae739aacb365064a2564439b8a1b"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/initializer_effects.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/initializer_effects.hpp",
+      "sha256": "660d0757e18ecdbf35d6b6652c6b564ae22f74079f7f80fc7dfeb48aa4e7c296"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_tape.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_tape.hpp",
+      "sha256": "2f8fa24f5beb9e72b8764a128dbbfd958f1b3914e11ffb5292b0a29d78b25594"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_control_system.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_control_system.hpp",
+      "sha256": "8b460ec0a48394a41515e7547e69e8ceaf0a3520ea79c89394bbe6fb4d0c6ce0"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/expf_constants.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/expf_constants.hpp",
+      "sha256": "79ad5b39ee48fff21ceb49d4b7745164672211c13ebda964090dd091525eab5f"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_gen_motion.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_gen_motion.cpp",
+      "sha256": "407b1092d6fcc066c188c7e4b22a47a0b8c3dfdb7bd7251a2a818d64da02f22a"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_clock_state.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_clock_state.cpp",
+      "sha256": "13ff7bc48ad8f2f9b52e045d84205039799eef9ec1a0744d0687d810cbaaa071"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_finite_tanh.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_finite_tanh.cpp",
+      "sha256": "d32aadef25f2c45981d0acedc48f1b374472e0c8ae1bdb1a60892bd63eb7e91e"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/startup_cosine.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/startup_cosine.cpp",
+      "sha256": "e1354675b9d0f2709e7deea648b7a302465dc26b6c859e244dc90da69a1d0d34"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/shared_buffer_bank.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/shared_buffer_bank.cpp",
+      "sha256": "85e77ae9f3760816abc22d6e032606866ec6836f68930fab982b3b1a74b98c0b"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_fft128.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_fft128.cpp",
+      "sha256": "8f9f9d7fad268e76425f6431664f01ebeef850c7336630e5c9fc4232fc5205ca"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_internal_control.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_internal_control.hpp",
+      "sha256": "74d2f001a94b3aa64528c1988da4195e5e4420bc24bf9eaba2ee5971825d0f96"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_audio_control.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_audio_control.cpp",
+      "sha256": "2afca693640d09f54bb7d44e8a70a096287499422bd6aafa7b9addfbbbe63df0"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/pure_engine.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/pure_engine.cpp",
+      "sha256": "6a246a10d9a3965595aa105619b0756cbdcf78cecfe2684b1ecdf3f1412992ef"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_grain.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_grain.hpp",
+      "sha256": "120e33b8dcc0cef935c7dfca2ef29c399444ebad9492454879d4044e3b035aab"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/staged_shared_chain.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/staged_shared_chain.cpp",
+      "sha256": "4b1f130d5dc58ce827c83baa7335c363f52d533c78412771d65675150f298eef"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/startup_numerics.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/startup_numerics.cpp",
+      "sha256": "6b6828fb1e9372a233caca0b5e84188d560cb29c59b0e07e0a1e43e199e4c86f"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_eq.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_eq.hpp",
+      "sha256": "b6b8d38b26b823c95c79e30b2593e1d664429434900af4125d1a206dfd88649a"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_fft512.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_fft512.cpp",
+      "sha256": "4005ade35fa73ff0cd4e590b947ee877a9a7698cb96ecc4efa536f7e3aea2198"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_control_lifecycle.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_control_lifecycle.cpp",
+      "sha256": "79cd0b2e42ea069ce7da4829f7957d8fd6541c22019f97da3707fac9d8f98f93"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/positive_power_status.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/positive_power_status.cpp",
+      "sha256": "9f84bc8cde7b7d03fab96e7f6872b47f97d06a21eeb802eb13ebed73b0a28ffe"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_impulse.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_impulse.cpp",
+      "sha256": "50daaf15bb032945e4446a0cd2076aaacc908740198837fb8882747d22aae46d"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_resonator.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_resonator.hpp",
+      "sha256": "e4846fd173cdfefe85dd21265dd72734a2de3627c8ac9057f4657dc9169d68dd"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/shared_analysis_bridge.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/shared_analysis_bridge.hpp",
+      "sha256": "4491fd8b46ef4d200473a4ea8d23e7a82f51ade62a66775b50df61ca8aeee24a"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/pure_engine_foreground.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/pure_engine_foreground.cpp",
+      "sha256": "c43eb441662834956f8ae3f831e51d37fee0d3a78829074fe4aa19bde2eb54d5"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_reverb.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_reverb.hpp",
+      "sha256": "a8b550ceb2ff4b20c4da675aa4e74239713771944749aedae0ffe91fba4e4e69"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/initializer_effects.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/initializer_effects.cpp",
+      "sha256": "cef51c699e33534dfdf9777393fcd921696da51a883628c354b0f28d94f55898"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_control_system.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_control_system.cpp",
+      "sha256": "09abf8cec8dfcdf758bb59e960ae8c36719767408002c1ddeb6f73b9117c90be"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_internal_control_neutral.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_internal_control_neutral.cpp",
+      "sha256": "d42498e4d357989e2b4896be494862aa596aac1e17c785031044aaefb61878df"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_tape.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_tape.cpp",
+      "sha256": "74cd422199c4b294033e14b261dd8c1030d52ea02b561a91fdbc3b45a5fb12f2"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_gen_motion.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_gen_motion.hpp",
+      "sha256": "4c0239919a4562481830c6e7c0b4bd4a5e5c4746b5b77247c2f75de21eaf9e09"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_finite_tanh.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_finite_tanh.hpp",
+      "sha256": "4814abd0dd5d92c380492142e60d9bbd2793fa661c35a21af55d00e9bb16e44a"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_clock_state.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_clock_state.hpp",
+      "sha256": "9ea18a445fb5108cbb7408a2c799ed39f4c8e19a45b9034fe5d6c5c8bed59890"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/shared_buffer_bank.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/shared_buffer_bank.hpp",
+      "sha256": "276294c2d8e906cf86b20d0afd271d2df2cde821fe962d1d78dd9f7df38360f0"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_spectral.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_spectral.hpp",
+      "sha256": "bc34b980e39f32572f2298860a643d32e6c1ed84ab70d68d80ae37c66929f901"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_glue_stream.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_glue_stream.hpp",
+      "sha256": "1d16dd10e65dfb7dfcc42948e3b048dad8ec5b8267d5df41de475cd777e57959"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/pure_engine_startup.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/pure_engine_startup.hpp",
+      "sha256": "d4072dbe1f98fadab22a0914dbafa755c11a8c44e1fb7816c803664db2dc917a"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_swell.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_swell.hpp",
+      "sha256": "4ed42828f0a6cf4b2db2a16b684768c82ae29f9b22b24239e95122d406b5c618"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/mode_transition.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/mode_transition.hpp",
+      "sha256": "a0f35571e2ec4722d991cd1b7fd9f86731d84c618af05a4a4f34e79648d11608"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/positive_power_numeric.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/positive_power_numeric.hpp",
+      "sha256": "3380aa91ae39cfc490185b0f3dbc685ac9b51f2bd6a995ea3929b3ea93d70240"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/tape_math_status.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/tape_math_status.hpp",
+      "sha256": "59a331a9e40d220702d93220fe865e59efdd2d72a5bffc84603a839c964b1176"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_pitch.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_pitch.hpp",
+      "sha256": "ba2ccfc32f903cbf4f5139d35d0c368031f37089b70b879ba6f519dc4ab7b389"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_shared_analysis.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_shared_analysis.cpp",
+      "sha256": "9a66fd687f3c01c288bb24b799116033f65383ee9af75b67492a576d4bd8693f"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/gen_parameter_domain.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/gen_parameter_domain.hpp",
+      "sha256": "627207b7d317c6cbaa1a2f4ab0785008cedbd57bb9b98b7366b7f4759dec5feb"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_shared_chain.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_shared_chain.cpp",
+      "sha256": "3b661b8c6db554ef70389c6199c11136d8c37934f8506ac07b38d6f86f421f9c"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_audio_frame_orchestrator.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_audio_frame_orchestrator.cpp",
+      "sha256": "580633ad5dfb6eb7b136b67b0560dacbf00a0bb264eac86c858422299bbf5c47"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_ensemble.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_ensemble.cpp",
+      "sha256": "867d14e5b5e709155cc1bf3984ccdda50adac77fa6d91ae4a445775e07c3d80d"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_gen.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_gen.hpp",
+      "sha256": "bb8d2f9140eb256353f6627166f184351a8506236863c15d6bd0fc28b0beee3b"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/gen_adapter.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/gen_adapter.cpp",
+      "sha256": "0fd5f128fce48bd841490b9d03720c4715fb4aafb79a4abf32f493243c830244"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_glue_output.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_glue_output.cpp",
+      "sha256": "8d5ccb21560ad35ef8d40096387796f3910acaade8061dcfdf378e1215d0ae66"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_common_math.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_common_math.cpp",
+      "sha256": "2d3baca82209653e3a2149d91d3d12e42447939671fdc761a518bac1dd3d8b7c"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_glue_processor.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_glue_processor.hpp",
+      "sha256": "d5ca7bd2c6b8dde8ad4b7d1e793a4c959ed95c721afc7afa6e49fc2bdd542be8"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/initializer_dispatch.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/initializer_dispatch.cpp",
+      "sha256": "0194c50066ce6935fd62bc3d29e98ff99bc08e68b50e808341589c4daedf1e30"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_control_audio_bridge.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_control_audio_bridge.hpp",
+      "sha256": "3167b143db0e2c6c21e99ad4dafc91d58898f8211a5d0e25f02aefc7d78fa649"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_phaser.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_phaser.cpp",
+      "sha256": "d0a56f80b74ec219d227a07fec2076e86fd07bf3776028680a73ad19481d430c"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/component_abi.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/component_abi.cpp",
+      "sha256": "a5f8a5e0538baf993a315b4583ce31c523c5361764ea5772926b3835d0f737f5"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/logarithm_constants.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/logarithm_constants.hpp",
+      "sha256": "a4c7157ffb71085027f81614cb620135cbe740ce3dc1f68494add2d008822463"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/spectral_c_api.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/spectral_c_api.cpp",
+      "sha256": "78c4fcf1eb074272d61619d9f1e6aec6ab8a81d67b02949e414cb02989591285"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/kernel_rack.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/kernel_rack.cpp",
+      "sha256": "35e905a1808e3dd90c8dcf06852df3661ffd7acf98c711298d41b294ac173c7b"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/receiver_mailbox_bridge.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/receiver_mailbox_bridge.cpp",
+      "sha256": "d7e83d007c88266cca52099a558ddf29a6929e88642f61227d4f0797ba66b760"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/kernel_rack_bindings.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/kernel_rack_bindings.hpp",
+      "sha256": "2131926c852037555e821fe7b62b2d733e52f80197fc2f42396c3876067be47d"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/foreground_protocol.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/foreground_protocol.hpp",
+      "sha256": "409d2f3e2db67cecbece7a72fe0ee79f61d06ea292cdaeb7e117a125407d7660"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/positive_power_exp2_coefficients.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/positive_power_exp2_coefficients.hpp",
+      "sha256": "055af717fd52aa15e19f974e7549f3fb0868e5d5f792556ced15fd10d53a84e5"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/gen_block.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/gen_block.hpp",
+      "sha256": "0a322b6dee3abdb106c4eec49b8d5e5f2621455da44f065663e6860d5b1e5ae6"
+    },
+    {
+      "source": "LostFound_ReverseEngineering/09_Validation/PureEngineIntegration/round29_swell_signal_domain/core_rebuild/source/readable_control_receiver.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/core/readable_control_receiver.hpp",
+      "sha256": "2803079abe61597c74f545d5b4c6dbe4bd5211708461423cbca269abbd4aa583"
+    },
+    {
+      "source": "work/lf-research-standalone-v15-011-20261203/src/ResearchEngine.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/host/ResearchEngine.cpp",
+      "sha256": "ab56fe19660d39fb00652d5fe543e1ab2cdea860ed86f5309f7254b805e46bbe"
+    },
+    {
+      "source": "work/lf-research-standalone-v15-011-20261203/src/ResearchEngine.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/host/ResearchEngine.hpp",
+      "sha256": "bc0b58b67dee7819a6b91d17b29d8a3d7986211507f13778f904bdfb471d4249"
+    },
+    {
+      "source": "work/lf-research-standalone-v15-011-20261203/src/HostAdapter.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/host/HostAdapter.cpp",
+      "sha256": "988265c302ade8cd44411a97cebe6da8f2495d470200388ae73ca4a136a091df"
+    },
+    {
+      "source": "work/lf-research-standalone-v15-011-20261203/src/HostAdapter.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/host/HostAdapter.hpp",
+      "sha256": "168d5b68ff89f97acf955bc167d077c32f8855d4195d599d1750fd10af16bf8e"
+    },
+    {
+      "source": "work/lf-research-standalone-v15-011-20261203/src/ParameterMailbox.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/host/ParameterMailbox.hpp",
+      "sha256": "f50b85fc6e126af7a57cc80b0dc17ba4aea544e7b37c774297b512b524294390"
+    },
+    {
+      "source": "work/lf-research-standalone-v15-011-20261203/assets/original-wordmark.svg",
+      "copy": "work/lf-research-plugins-v15-012-20261204/assets/original-wordmark.svg",
+      "sha256": "2a07aec794485e77bda7c6ea6845651af4c2cd696c07e6ee3e8821f19d1ba10a"
+    },
+    {
+      "source": "work/lf-research-standalone-v15-011-20261203/assets/Icon.png",
+      "copy": "work/lf-research-plugins-v15-012-20261204/assets/Icon.png",
+      "sha256": "5f52cf46632ded842ac4baa3f19af0f501ce6cce2589a4d7979a1c4fe7d6d849"
+    },
+    {
+      "source": "work/lf-research-standalone-v15-011-20261203/tests/transport_tests.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/tests/transport_tests.cpp",
+      "sha256": "565e01ac09e70d509daf96a763d31923849df72802e5f89a0e4eb344467958a8"
+    },
+    {
+      "source": "work/lf-research-standalone-v15-011-20261203/tests/panel_tests.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/tests/panel_tests.cpp",
+      "sha256": "54086d202f0f0e0ee9c5200c40e05225e84144358c96e0b06b13f98ff08f95bf"
+    },
+    {
+      "source": "work/lf-research-standalone-v15-011-20261203/tests/engine_replay.cpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/tests/engine_replay.cpp",
+      "sha256": "12deca4f779cff73d1c79c6f8036cc0896d9c7f58bee6302f611f2d8bdc837bd"
+    },
+    {
+      "source": "work/lf-research-standalone-v15-011-20261203/tests/rack_map.hpp",
+      "copy": "work/lf-research-plugins-v15-012-20261204/tests/rack_map.hpp",
+      "sha256": "85750143d509f16a399e490e27bebbb8097d6695b2a72c245de84e8180659cb7"
+    },
+    {
+      "source": "work/plugin-fleet-audit/JUCE-au-memory-fix/LICENSE.md",
+      "copy": "work/lf-research-plugins-v15-012-20261204/ThirdPartyLicenses/00_JUCE-au-memory-fix_LICENSE.md",
+      "sha256": "4f635c4cf805e2c16c439199321a880225e1a1bc708a65bff113efa8000e7ffe"
+    },
+    {
+      "source": "work/plugin-fleet-audit/JUCE-au-memory-fix/modules/juce_audio_plugin_client/AU/AudioUnitSDK/LICENSE.txt",
+      "copy": "work/lf-research-plugins-v15-012-20261204/ThirdPartyLicenses/01_AudioUnitSDK_LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "source": "work/plugin-fleet-audit/JUCE-au-memory-fix/modules/juce_audio_processors/format_types/VST3_SDK/LICENSE.txt",
+      "copy": "work/lf-research-plugins-v15-012-20261204/ThirdPartyLicenses/02_VST3_SDK_LICENSE.txt",
+      "sha256": "b8f97584fe732983e7924221e6afc6f7355556fe28e6f494352a40f68aadb309"
+    },
+    {
+      "source": "work/plugin-fleet-audit/JUCE-au-memory-fix/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/LICENSE.txt",
+      "copy": "work/lf-research-plugins-v15-012-20261204/ThirdPartyLicenses/03_pluginterfaces_LICENSE.txt",
+      "sha256": "b8f97584fe732983e7924221e6afc6f7355556fe28e6f494352a40f68aadb309"
+    },
+    {
+      "source": "work/plugin-fleet-audit/JUCE-au-memory-fix/modules/juce_audio_processors/format_types/VST3_SDK/base/LICENSE.txt",
+      "copy": "work/lf-research-plugins-v15-012-20261204/ThirdPartyLicenses/04_base_LICENSE.txt",
+      "sha256": "0f2816e420690499dcf916da261b309f950a7f9f25d322e5c0d8bc883a1c7dff"
+    },
+    {
+      "source": "work/plugin-fleet-audit/JUCE-au-memory-fix/modules/juce_audio_processors/format_types/VST3_SDK/public.sdk/LICENSE.txt",
+      "copy": "work/lf-research-plugins-v15-012-20261204/ThirdPartyLicenses/05_public.sdk_LICENSE.txt",
+      "sha256": "0f2816e420690499dcf916da261b309f950a7f9f25d322e5c0d8bc883a1c7dff"
+    }
+  ]
+}

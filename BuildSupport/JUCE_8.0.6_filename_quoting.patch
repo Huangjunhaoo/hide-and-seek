@@ -1,0 +1,12 @@
+--- a/extras/Build/CMake/JUCEUtils.cmake
++++ b/extras/Build/CMake/JUCEUtils.cmake
+@@ -1228,7 +1228,8 @@
+             COMMAND ${CMAKE_COMMAND} -E echo "removing moduleinfo.json"
+             COMMAND ${CMAKE_COMMAND} -E remove -f
+                 "${output_path}/Contents/moduleinfo.json"
+-                "${output_path}/Contents/Resources/moduleinfo.json")
++                "${output_path}/Contents/Resources/moduleinfo.json"
++            VERBATIM)
+ 
+         if(vst3_auto_manifest)
+             juce_enable_vst3_manifest_step(${shared_code_target})

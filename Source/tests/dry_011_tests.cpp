@@ -1,0 +1,20 @@
+#include "PluginProcessor.hpp"
+#include "heap_thread.hpp"
+#include <cstdio>
+#include <cmath>
+using namespace lf_plugin;
+static unsigned checks=0;
+#define CHECK(v) do{++checks;if(!(v)){std::fprintf(stderr,"FAIL line %d: %s\n",__LINE__,#v);return 1;}}while(0)
+static float tone(unsigned c,uint64_t i,double rate){return float((c?.009:.015)*std::sin(6.283185307179586*(c?613:997)*double(i)/rate));}
+int main(){
+ juce::ScopedJuceInitialiser_GUI gui;auto meta=std::make_unique<Processor>();CHECK(meta->getParameters().size()==ParameterCount);CHECK(meta->parameter(KillDry).paramID=="kill_dry");CHECK(meta->parameter(KillDry).getParameterIndex()==28);CHECK(meta->parameter(KillDry).isBoolean());CHECK(meta->parameter(InputDB).getLabel()=="dB"&&meta->parameter(OutputDB).getLabel()=="dB");CHECK(meta->parameter(InputDB).getText(meta->parameter(InputDB).getDefaultValue(),0)=="0.0 dB");CHECK(std::abs(meta->parameter(InputDB).convertFrom0to1(meta->parameter(InputDB).getValueForText("+6.0 dB"))-6)<.0001f);CHECK(std::abs(meta->parameter(OutputDB).convertFrom0to1(meta->parameter(OutputDB).getValueForText("-12.0 dB"))+12)<.0001f);
+ Snapshot saved;set(saved,KillDry,1);set(saved,InputDB,6);set(saved,OutputDB,-12);CHECK(meta->restoreSnapshot(saved));CHECK(meta->saveProgram(42,"Dry switch"));auto recalled=std::make_unique<Processor>();recalled->setCurrentProgram(42);CHECK(encode(recalled->snapshot())==encode(saved));juce::MemoryBlock state;meta->getStateInformation(state);CHECK(state.getSize()==80);recalled->setStateInformation(state.getData(),int(state.getSize()));CHECK(get(recalled->snapshot(),KillDry)==1);auto native=encode(saved);recalled->setStateInformation(native.data(),56);CHECK(encode(recalled->snapshot())==native);
+ uint64_t heap=0;double maxError=0,maxKilled=0,maxMuted=0,maxBypass=0;
+ for(double rate:{44100.,48000.,96000.}){
+  auto p=std::make_unique<Processor>();Snapshot s;set(s,Mix,0);set(s,Glue,0);set(s,InputDB,6);set(s,OutputDB,-12);set(s,KillDry,0);CHECK(p->restoreSnapshot(s));p->prepareToPlay(rate,512);juce::AudioBuffer<float>b(2,512);juce::MidiBuffer midi;midi.ensureSize(128);const unsigned latency=unsigned(p->getLatencySamples());uint64_t frame=0;const float gain=std::pow(10.f,6.f/20.f)*std::pow(10.f,-12.f/20.f);
+  const auto render=[&](double seconds,int kind){const uint64_t end=frame+uint64_t(seconds*rate),begin=frame;while(frame<end){const int n=int(std::min<uint64_t>(512,end-frame));b.setSize(2,n,false,false,true);for(unsigned c=0;c<2;++c)for(int i=0;i<n;++i)b.setSample(int(c),i,tone(c,frame+unsigned(i),rate));host_heap_begin();if(kind==3)p->processBlockBypassed(b,midi);else p->processBlock(b,midi);HostHeapCounts h;host_heap_end(&h);for(auto v:h.v)heap+=v;for(unsigned c=0;c<2;++c)for(int i=0;i<n;++i){const float x=b.getSample(int(c),i);if(!std::isfinite(x))return false;if(frame+unsigned(i)>begin+uint64_t(rate*.3)){if(kind==0)maxError=std::max(maxError,std::abs(double(x)-double(tone(c,frame+unsigned(i)-latency,rate)*gain)));if(kind==1)maxKilled=std::max(maxKilled,std::abs(double(x)));if(kind==2)maxMuted=std::max(maxMuted,std::abs(double(x)));if(kind==3)maxBypass=std::max(maxBypass,std::abs(double(x)-tone(c,frame+unsigned(i)-latency,rate)));}}frame+=unsigned(n);}return p->failure()==0;};
+  CHECK(render(1.,0));p->parameter(KillDry).setValueNotifyingHost(1);CHECK(render(.5,1));p->parameter(KillDry).setValueNotifyingHost(0);p->setOutputMuted(true);CHECK(render(.5,2));p->setOutputMuted(false);p->parameter(KillDry).setValueNotifyingHost(1);CHECK(render(1.,3));p->parameter(LeftOn).setValueNotifyingHost(0);p->parameter(RightOn).setValueNotifyingHost(0);CHECK(render(.5,1));p->releaseResources();
+ }
+ CHECK(maxError<3e-7);CHECK(maxKilled<1e-9);CHECK(maxMuted<1e-12);CHECK(maxBypass<1e-7);CHECK(heap==0);
+ std::printf("{\"passed\":true,\"checks\":%u,\"rates\":[44100,48000,96000],\"Mix0_Dry_gain_and_latency_max_error\":%.9g,\"Kill_Dry_max\":%.9g,\"Mute_max\":%.9g,\"host_bypass_max_error\":%.9g,\"old56_new80_and_PC_KillDry_restore\":true,\"gain_text_is_dB\":true,\"audio_heap_calls\":%llu}\n",checks,maxError,maxKilled,maxMuted,maxBypass,(unsigned long long)heap);return 0;
+}
